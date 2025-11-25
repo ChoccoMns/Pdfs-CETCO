@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "ALMOXARIFADO",
+    "para": "Alberto.Moura@mineralstech.com;victor.santos@mineralstech.com",
+    "cc": "Julia.Rangel@mineralstech.com",
+    "mensagem": "Bom dia a todos!\n \nSegue o protocolo para atendimento:\n\n{{TABELA}}"
+  },
+  {
+    "nome": "Teste",
+    "para": "Kaiky.Ferreira@mineralstech.com",
+    "cc": "",
+    "mensagem": "Bom dia a todos!\n \nSegue o protocolo para atendimento:\n\n{{TABELA}}"
+  },
+  {
+    "nome": "FINANCEIRO",
+    "para": "Lorraine.Goncalves@mineralstech.com",
+    "cc": "Rozania.Junqueira@mineralstech.com;Julia.Rangel@mineralstech.com;Danielle.Brandao@mineralstech.com;guilherme.pereira@mineralstech.com",
+    "mensagem": "Bom dia a todos!\n \n\nSegue o link para acesso á documentação referente ao titulo para pagamento:\n\n{{TABELA}}"
+  }
+]
